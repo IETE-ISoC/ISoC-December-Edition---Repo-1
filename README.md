@@ -236,8 +236,5 @@ class EmailScheduler:
    - Regular backups
    - Access control
 
-## Support
 
-### Contact
-- Email: roushanraj6641@gmail.com
 
